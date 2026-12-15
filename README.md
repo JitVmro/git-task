@@ -22,6 +22,7 @@ system-level value was placed in `.git/gitconfig-system` and used as an isolated
 system config for the exercise. The values were verified with:
 
 ```powershell
+$env:GIT_CONFIG_SYSTEM = "$PWD\.git\gitconfig-system"
 git config --show-origin --get-all task.assignment-scope
 ```
 
